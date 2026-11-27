@@ -1,0 +1,95 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 6628 >>
+stream
+0.100 0.160 0.340 rg BT /F2 19.0 Tf 1 0 0 1 48.0 796.0 Tm (Youssef Mansouri) Tj ET
+0.220 0.330 0.620 rg BT /F2 11.0 Tf 1 0 0 1 48.0 778.0 Tm (Machine Learning Engineering Student & Applied AI Intern) Tj ET
+0.300 0.330 0.380 rg BT /F1 9.2 Tf 1 0 0 1 48.0 763.0 Tm (Tunis, Tunisia  |  youssef.mansouri@email.com  |  +216 55 102 304  |  github.com/ymansouri-ml) Tj ET
+0.220 0.330 0.620 RG 1.20 w 48.0 753.0 m 547.0 753.0 l S
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 737.0 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.4 Tf 1 0 0 1 48.0 724.0 Tm (Final-year M.Sc. Data Science and Machine Learning student with hands-on internship and) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.4 Tf 1 0 0 1 48.0 711.5 Tm (project experience building data preprocessing pipelines, developing and evaluating) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.4 Tf 1 0 0 1 48.0 699.0 Tm (scikit-learn machine learning models, containerizing services with Docker, and prototyping LLM) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.4 Tf 1 0 0 1 48.0 686.5 Tm (and RAG applications with LangChain on cloud platforms.) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 668.0 Tm (EDUCATION) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 664.0 m 547.0 664.0 l S
+0.120 0.140 0.180 rg BT /F2 9.6 Tf 1 0 0 1 48.0 651.0 Tm (M.Sc. in Data Science & Machine Learning  |  National School of Computer Science \(ENSI\)) Tj ET
+0.320 0.350 0.400 rg BT /F3 8.8 Tf 1 0 0 1 48.0 639.0 Tm (2024 - Present  |  Coursework: Machine Learning Fundamentals, Statistical Learning, MLOps, NLP) Tj ET
+0.120 0.140 0.180 rg BT /F2 9.6 Tf 1 0 0 1 48.0 625.0 Tm (B.Sc. in Computer Science  |  University of Tunis El Manar) Tj ET
+0.320 0.350 0.400 rg BT /F3 8.8 Tf 1 0 0 1 48.0 613.0 Tm (2021 - 2024  |  Graduated with Honors) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 597.0 Tm (WORK EXPERIENCE & ML PROJECTS) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 593.0 m 547.0 593.0 l S
+0.120 0.140 0.180 rg BT /F2 9.8 Tf 1 0 0 1 48.0 580.0 Tm (Machine Learning Engineer Intern - DataPulse AI) Tj ET
+0.320 0.350 0.400 rg BT /F3 8.8 Tf 1 0 0 1 48.0 568.0 Tm (Jun 2025 - Sep 2025  |  Tools: Python, pandas, NumPy, scikit-learn, Git, Docker, AWS \(EC2, S3\)) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 555.5 Tm (- Built reproducible data preprocessing pipelines in Python, pandas, and NumPy to clean,) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 543.5 Tm (  impute, and engineer features across 1.2M+ customer records.) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 531.5 Tm (- Developed and evaluated supervised machine learning models in scikit-learn \(Random Forest,) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 519.5 Tm (  Gradient Boosting, Logistic Regression\) using stratified k-fold cross-validation, ROC-AUC,) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 507.5 Tm (  and F1-score, lifting churn detection recall by 18%.) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 495.5 Tm (- Collaborated daily with backend software engineers through Git pull requests and packaged) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 483.5 Tm (  model training and REST inference services in Docker containers deployed on AWS cloud) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 471.5 Tm (  platforms \(EC2 and S3\).) Tj ET
+0.120 0.140 0.180 rg BT /F2 9.8 Tf 1 0 0 1 48.0 454.5 Tm (Technical Documentation RAG Assistant \(ML & GenAI Project\) - Open-Source Applied AI) Tj ET
+0.120 0.140 0.180 rg BT /F2 9.8 Tf 1 0 0 1 48.0 442.5 Tm (Project) Tj ET
+0.320 0.350 0.400 rg BT /F3 8.8 Tf 1 0 0 1 48.0 430.5 Tm (Jan 2025 - May 2025  |  Tools: Python, LLMs, RAG, LangChain, Docker, Git, Google Cloud Run) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 418.0 Tm (- Experimented with modern AI technologies by building a Retrieval-Augmented Generation) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 406.0 Tm (  \(RAG\) question-answering system powered by LLMs and LangChain.) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 394.0 Tm (- Containerized the ingestion and retrieval pipeline with Docker, tracked experiments with) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 382.0 Tm (  Git, and deployed a prototype service on Google Cloud Run.) Tj ET
+0.120 0.140 0.180 rg BT /F2 9.8 Tf 1 0 0 1 48.0 365.0 Tm (Industrial Sensor Anomaly Prediction \(End-to-End ML Project\) - ENSI Machine Learning Lab) Tj ET
+0.320 0.350 0.400 rg BT /F3 8.8 Tf 1 0 0 1 48.0 353.0 Tm (Sep 2024 - Dec 2024  |  Tools: Python, NumPy, pandas, scikit-learn, Git) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 340.5 Tm (- Applied core Machine Learning fundamentals including feature scaling, PCA dimensionality) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 328.5 Tm (  reduction, hyperparameter grid search, and precision-recall evaluation using Python,) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 316.5 Tm (  NumPy, pandas, and scikit-learn.) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 299.5 Tm (SKILLS) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 295.5 m 547.0 295.5 l S
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 282.5 Tm (- Programming & Data Processing: Python, pandas, NumPy, SQL) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 270.3 Tm (- Machine Learning: scikit-learn, Machine Learning fundamentals \(supervised/unsupervised) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 258.1 Tm (  learning, feature engineering, cross-validation, model evaluation\), Experience with) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 245.9 Tm (  end-to-end ML projects) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 233.7 Tm (- Generative AI & LLMs: LLMs, RAG \(Retrieval-Augmented Generation\), LangChain) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 221.5 Tm (- DevOps, Version Control & Cloud: Git, Docker, Cloud platforms \(AWS EC2, AWS S3, Google Cloud) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 209.3 Tm (  Run\)) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 193.1 Tm (CERTIFICATIONS) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 189.1 m 547.0 189.1 l S
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 176.1 Tm (- AWS Certified Cloud Practitioner \(2025\)) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 163.9 Tm (- DeepLearning.AI Machine Learning Specialization \(2024\)) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 147.7 Tm (LANGUAGES) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 143.7 m 547.0 143.7 l S
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 130.7 Tm (English \(Fluent\)  |  French \(Fluent\)  |  Arabic \(Native\)) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000007105 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+7251
+%%EOF

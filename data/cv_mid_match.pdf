@@ -1,0 +1,83 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 5026 >>
+stream
+0.100 0.160 0.340 rg BT /F2 19.0 Tf 1 0 0 1 48.0 796.0 Tm (Salma Ben Ali) Tj ET
+0.220 0.330 0.620 rg BT /F2 11.0 Tf 1 0 0 1 48.0 778.0 Tm (Junior Data Analyst & Applied Statistics Graduate) Tj ET
+0.300 0.330 0.380 rg BT /F1 9.2 Tf 1 0 0 1 48.0 763.0 Tm (Sousse, Tunisia  |  salma.benali@email.com  |  +216 22 490 811  |  github.com/salma-analytics) Tj ET
+0.220 0.330 0.620 RG 1.20 w 48.0 753.0 m 547.0 753.0 l S
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 737.0 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.4 Tf 1 0 0 1 48.0 724.0 Tm (Applied Statistics and Data Analytics graduate experienced in Python data cleaning with pandas) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.4 Tf 1 0 0 1 48.0 711.5 Tm (and NumPy, version control with Git, and SQL/BI reporting. Completed academic coursework in) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.4 Tf 1 0 0 1 48.0 699.0 Tm (Machine Learning fundamentals and looking to transition from business data analytics into) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.4 Tf 1 0 0 1 48.0 686.5 Tm (hands-on machine learning engineering.) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 668.0 Tm (EDUCATION) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 664.0 m 547.0 664.0 l S
+0.120 0.140 0.180 rg BT /F2 9.6 Tf 1 0 0 1 48.0 651.0 Tm (B.Sc. in Applied Statistics & Data Analytics  |  Institut Superieur de Gestion \(ISG\)) Tj ET
+0.320 0.350 0.400 rg BT /F3 8.8 Tf 1 0 0 1 48.0 639.0 Tm (2022 - 2025  |  Coursework: Probability, Linear Regression, Machine Learning Fundamentals, Databases) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 623.0 Tm (WORK EXPERIENCE & ACADEMIC PROJECTS) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 619.0 m 547.0 619.0 l S
+0.120 0.140 0.180 rg BT /F2 9.8 Tf 1 0 0 1 48.0 606.0 Tm (Data Analytics & ETL Intern - FinSight Analytics) Tj ET
+0.320 0.350 0.400 rg BT /F3 8.8 Tf 1 0 0 1 48.0 594.0 Tm (Jun 2025 - Aug 2025  |  Tools: Python, pandas, NumPy, SQL, Git, Google Cloud BigQuery, Power BI) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 581.5 Tm (- Built automated tabular data cleaning and preprocessing scripts in Python using pandas and) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 569.5 Tm (  NumPy to standardize weekly retail sales datasets.) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 557.5 Tm (- Collaborated with software engineers using Git branches and pull requests to validate data) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 545.5 Tm (  schemas and load curated tables into Google Cloud Platform \(BigQuery and Cloud Storage\).) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 533.5 Tm (- Created interactive KPI dashboards in Power BI for commercial stakeholders.) Tj ET
+0.120 0.140 0.180 rg BT /F2 9.8 Tf 1 0 0 1 48.0 516.5 Tm (Regional Housing Price Regression Study \(University Coursework Project\) - ISG) Tj ET
+0.120 0.140 0.180 rg BT /F2 9.8 Tf 1 0 0 1 48.0 504.5 Tm (Quantitative Methods Capstone) Tj ET
+0.320 0.350 0.400 rg BT /F3 8.8 Tf 1 0 0 1 48.0 492.5 Tm (Feb 2025 - Apr 2025  |  Tools: Python, NumPy, pandas, statsmodels, R) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 480.0 Tm (- Applied Machine Learning fundamentals \(train/test split, multiple linear regression,) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 468.0 Tm (  regularization concepts, and RMSE evaluation\) on 15,000 property listings using) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 456.0 Tm (  statsmodels and R.) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 444.0 Tm (- Performed exploratory data analysis, outlier treatment, and feature correlation analysis) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 54.0 432.0 Tm (  with pandas and NumPy.) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 415.0 Tm (SKILLS) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 411.0 m 547.0 411.0 l S
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 398.0 Tm (- Programming & Data Wrangling: Python, pandas, NumPy, SQL, R) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 385.8 Tm (- Statistical & Analytical Modeling: Machine Learning fundamentals \(linear/logistic) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 373.6 Tm (  regression, train-test validation, bias-variance tradeoff\), statsmodels, Matplotlib, Power) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 361.4 Tm (  BI) Tj ET
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 349.2 Tm (- Tools & Cloud Platforms: Git, Cloud platforms \(Google Cloud BigQuery, Google Cloud Storage\)) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 333.0 Tm (CERTIFICATIONS) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 329.0 m 547.0 329.0 l S
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 316.0 Tm (- Google Data Analytics Professional Certificate \(2024\)) Tj ET
+0.100 0.160 0.340 rg BT /F2 10.5 Tf 1 0 0 1 48.0 299.8 Tm (LANGUAGES) Tj ET
+0.750 0.780 0.840 RG 0.50 w 48.0 295.8 m 547.0 295.8 l S
+0.120 0.140 0.180 rg BT /F1 9.2 Tf 1 0 0 1 48.0 282.8 Tm (English \(Professional\)  |  French \(Fluent\)  |  Arabic \(Native\)) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000425 00000 n 
+0000005503 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5649
+%%EOF

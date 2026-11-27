@@ -1,0 +1,5 @@
+streamlit
+litellm
+pymupdf
+python-dotenv
+pydantic

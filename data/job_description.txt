@@ -1,0 +1,25 @@
+Machine Learning Engineer Intern
+
+We are looking for a Machine Learning Engineer Intern to join our AI team.
+
+Requirements:
+- Python
+- pandas
+- NumPy
+- scikit-learn
+- Machine Learning fundamentals
+- Git
+- Docker
+- Experience with ML projects
+
+Nice to have:
+- LLMs
+- RAG
+- LangChain
+- Cloud platforms
+
+Responsibilities:
+- Develop and evaluate machine learning models
+- Build data preprocessing pipelines
+- Collaborate with software engineers
+- Experiment with AI technologies
